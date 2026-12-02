@@ -18,7 +18,7 @@ A utilização da IA não teve como objetivo gerar uma solução pronta sem inte
 
 ## 2. O que foi Desenvolvido Originalmente pelo Aluno
 
-Ao longo do notebook `k-means.ipynb`, o aluno concebeu, codificou e validou de forma autoral a base estrutural do projeto:
+Ao longo do notebook exploratório `DRAFT_k-means.ipynb` (posteriormente consolidado em `k-means.ipynb`), o aluno concebeu, codificou e validou de forma autoral a base estrutural do projeto:
 
 1. **Definição do Problema, Escopo e EDA:**
    * Escolha do dataset público **Brazilian E-Commerce by Olist** (Kaggle) e formulação da investigação não supervisionada para responder à pergunta: *"Some customers didn't write a review. But why are they happy or mad?"*
@@ -56,6 +56,10 @@ Durante o desenvolvimento e revisão do `k-means.ipynb`, o assistente de IA atuo
 * **Alerta de Git:** Indicação para adicionar `brazilian-ecommerce/` (>100 MB de CSVs brutos do Kaggle) ao `.gitignore` antes dos commits.
 * **Documentação:** Elaboração e alinhamento de `README.md`, `README_PT.md`, `AI_REPORT.md` e `RELATORIO_IA.md` no padrão visual do portfólio acadêmico do aluno, usando apenas números verificados nas saídas executadas do notebook.
 
+### 3.5. Fluxo em Dois Notebooks e Limpeza dos Markdowns (`DRAFT_k-means.ipynb` → `k-means.ipynb`)
+* **Preservação do Rascunho Autoral:** `DRAFT_k-means.ipynb` foi mantido intacto no repositório como registro transparente de todas as hipóteses intermediárias, anotações de estudo e checagens exploratórias feitas pelo aluno.
+* **Versão Final Limpa:** `k-means.ipynb` foi clonado preservando literalmente todas as células de código e saídas executadas de `DRAFT_k-means.ipynb` (limpando apenas o log extenso do `%pip install` na célula 0), com atuação da IA restrita a enxugar e padronizar os textos em Markdown no estilo técnico direto do aluno, sem alterar código nem comentários.
+
 ---
 
 ## 4. O que NÃO foi Feito pela IA
@@ -77,7 +81,7 @@ Para garantir a transparência da autoria acadêmica:
 | **Engenharia de Atributos** | Cálculo de durações e `freight_ratio`, limpeza de anomalias, `log1p`, *clipping* e correlação. | Alertas estatísticos (escala, colinearidade, impacto de binárias no K-Means). |
 | **`KMeans` do Zero** | Implementação da classe, `K-Means++`, vetorização, `X_toy`, duelo e Silhueta. | Dicas de arquitetura, truque matricial de distância e fix de bug no *sanity check*. |
 | **PCA e Storytelling** | Execução da SVD-PCA, `df_pca_loadings`, Biplot e tabela `cluster_profile`. | Apoio na interpretação dos *loadings* (`PC1`/`PC2`) e síntese executiva. |
-| **Repositório e Docs** | Fluxo Git, ajuste do `.gitignore` e escolha do modelo de portfólio. | Sugestões de commit, READMEs bilíngues e relatórios de transparência de IA. |
+| **Limpeza e Docs** | Preservação de `DRAFT_k-means.ipynb`, definição de estilo via `/grill-me` e fluxo Git. | Clonagem literal das células de código em `k-means.ipynb`, revisão dos Markdowns e docs bilíngues. |
 
 ---
 

@@ -88,7 +88,8 @@ labels = model.predict(X)
 
 ```text
 .
-├── k-means.ipynb               # End-to-end EDA, KMeans implementation, validation, and PCA analysis
+├── k-means.ipynb               # Cleaned final notebook: EDA, KMeans from scratch, validation, and PCA analysis
+├── DRAFT_k-means.ipynb         # Original exploratory workbook & study notes (preserved for transparency)
 ├── README.md                   # Project documentation (English)
 ├── README_PT.md                # Documentação do projeto (Português)
 ├── AI_REPORT.md                # AI Transparency & Methodology Report (English)
